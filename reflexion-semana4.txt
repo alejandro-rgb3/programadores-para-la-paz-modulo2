@@ -1,0 +1,10 @@
+porque usar erramients tecnologicas colabora y facilita la conectividad de la ciudadadnia para averiguar 
+o tambien para participar. asi habra un sitio donde la cuidadania podra usar (respetando las reglas del
+sitio mejorando el funcioamiento).
+esto traera varias ventajas donde la comunidad podra recibir informacion y dar opiniones de forma remota 
+o el mejoramiennto constante de la plataforma. 
+node.js al ser una tecnologia avierta se modificar y  antener las propias herramientas segun las necesidades,
+cuando es un software privado o cerrado se limitan las deciciones externas.
+tambien sera util en la rapidez para crear soluciones, permitiendo crear aplicaciones web, apis, sistemas
+en tiempo y automatizaciones usando java script en frontend y backend, facilitando que pequeños equipos 
+desarrollen proyectos rapidamenta  
