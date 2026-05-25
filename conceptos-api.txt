@@ -1,0 +1,6 @@
+que es una ruta: es una direccion URL especifica combinada con un metodo de comunicacion (GET O POST) que 
+el servidor utiliza para entender que quiere el usuario y como debe responder. como una puerta de entrada
+numerada en un edificio de oficinas, cada puerta corresponde a un departamento diferente.
+
+una aplicacion comunitaria puede servir para comunicacion entre la comunida y asi poder resolver dudas o 
+problemas mediante una aplicacion, echa para lo que se desee 

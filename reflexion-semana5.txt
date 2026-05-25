@@ -1,0 +1,6 @@
+en una cominidad, las personas utilizan diferentes dispositivos, ejemplo android, ios, computadores, etc,
+sin una api cada quien enviaria la informacion como se le ocurra. una api actua como un formulario esticto,
+define exactamente que datos se necesitan para un reporte como tipos de alerta o descripciones esto hece 
+que toda la informacion que entra al sistema sea limpia y facil de procesar.
+las apis permiten que sistemas diferentes que hablan diferentes idiomas se puedan comunicar, ejemplo un 
+reporte vecino generado en una aplicacion movil puede enviarse automaticamente mediante una api.  
